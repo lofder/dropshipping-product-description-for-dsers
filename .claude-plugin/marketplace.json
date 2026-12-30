@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "dropshipping-product-description-for-dsers",
+  "description": "Write product titles and descriptions for dropshipping products with DSers: from the supplier's real data with no invented claims, in your store's language, with clean variant names, image alt text, and SEO fields, saved to your DSers Import List once you agree or ready to paste for live products.",
+  "owner": {
+    "name": "lofder",
+    "url": "https://github.com/lofder"
+  },
+  "plugins": [
+    {
+      "name": "dropshipping-product-description-for-dsers",
+      "description": "Write product titles and descriptions for dropshipping products with DSers: from the supplier's real data with no invented claims, in your store's language, with clean variant names, image alt text, and SEO fields, saved to your DSers Import List once you agree or ready to paste for live products.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "lofder",
+        "url": "https://github.com/lofder"
+      },
+      "homepage": "https://github.com/lofder/dropshipping-product-description-for-dsers",
+      "repository": "https://github.com/lofder/dropshipping-product-description-for-dsers",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "dropshipping",
+        "dropship",
+        "dropshipper",
+        "product-description-generator",
+        "product-description",
+        "seo-title",
+        "meta-description",
+        "listing-optimization",
+        "alt-text",
+        "product-title",
+        "shopify-seo",
+        "product-listing",
+        "translate-listing",
+        "variant-names",
+        "copywriting",
+        "aliexpress",
+        "aliexpress-dropshipping",
+        "alibaba",
+        "1688",
+        "dvan",
+        "dsers",
+        "dsers-mcp",
+        "ecommerce",
+        "mcp",
+        "shopify",
+        "wix",
+        "woocommerce",
+        "ebay",
+        "tiktok-shop",
+        "amazon",
+        "walmart",
+        "big-cartel",
+        "jumpseller",
+        "bigcommerce",
+        "shopline",
+        "lpqv"
+      ]
+    }
+  ]
+}
